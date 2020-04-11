@@ -1,7 +1,7 @@
 Welcome to the sollve.github.io wiki!
 
 
-# Webpage of sollve.github.io
+# The webpage sollve.github.io
 
 This repository contains html files for a website for a project named SOLLVE. 
 
