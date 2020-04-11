@@ -10,5 +10,5 @@ The website's purpose is to provide a gathering of information of the SOLLVE pro
 
 
 
-# Note about SOLLVE 
+# About SOLLVE 
 SOLLVE is a project to provide enhancements for OpenMP on Exascale supercomputers. SOLLVE is part of the United States Department of Energy's Exascale Computing Project. 
